@@ -1,1 +1,29 @@
-{"name": "Geodetak", "short_name": "Geodetak", "lang": "cs", "start_url": "/", "display": "standalone", "background_color": "#0a1114", "theme_color": "#0a1114", "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{
+ "name": "Geodetak – Ing. Ondřej Nový",
+ "short_name": "Geodetak",
+ "description": "Geodetak.cz – geodetické práce, zaměření, vytyčení, kartografie a GIS analýzy v Moravskoslezském kraji. Ing. Ondřej Nový, Bolatice u Opavy.",
+ "lang": "cs",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0a1114",
+ "theme_color": "#0a1114",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  },
+  {
+   "src": "/android-chrome-192x192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/android-chrome-512x512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

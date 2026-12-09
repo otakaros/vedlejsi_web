@@ -1,0 +1,21 @@
+# Geodetak
+
+> Geodetak.cz – geodetické práce, zaměření, vytyčení, kartografie a GIS analýzy v Moravskoslezském kraji. Ing. Ondřej Nový, Bolatice u Opavy.
+
+Geodetak (geodetak.cz) je projekt Ing. Ondřeje Nového, geodeta a kartografa z Bolatic (Moravskoslezský kraj, CZ). Web je ve přípravě a přesměrovává na portfolio.
+
+## Služby
+- Geodézie
+- Zaměření stavby
+- Vytyčení
+- Kartografie
+- GIS analýzy
+- Geometrický plán
+
+## Odkazy
+- [Portfolio Ing. Ondřeje Nového](https://novyo.geodetak.cz/)
+- [Geodetak – geodézie a GIS](https://geodetak.cz/)
+- [Geodrona – dronová geodézie](https://geodrona.cz/)
+
+## Partneři
+- [Weblevne – moderní weby levně](https://weblevne.geodrona.cz/)
